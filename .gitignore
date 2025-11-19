@@ -1,0 +1,16 @@
+# Lua bytecode
+*.luac
+
+# State files created during turtle operation
+miner_state.txt
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
